@@ -1,0 +1,117 @@
+
+
+.aa {
+    width:600px;
+    margin:auto;
+    background:white;
+}
+
+
+
+.ll{
+    background:#1457db;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.logo{
+    width:110px;
+    margin-bottom:20px;
+}
+
+.title-box{
+    border:2px dashed #4dc4ff;
+    padding:10px;
+    margin-bottom:20px;
+}
+
+.title-box h1{
+    margin:0;
+    font-size:42px;
+}
+
+.ll-img{
+    width:100%;
+    border:2px dashed #4dc4ff;
+}
+
+.mm{
+    border:2px dashed #4dc4ff;
+    padding:10px;
+    margin-top:20px;
+}
+
+.mm h2{
+    margin:0;
+    font-size:28px;
+}
+
+.ll-text{
+    font-size:14px;
+    line-height:1.6;
+    margin-top:20px;
+}
+
+.hero button{
+    margin-top:20px;
+    padding:12px 28px;
+    border:none;
+    background:white;
+    color:#1457db;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* SECTIONS */
+
+.aslan{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    padding:30px;
+    background:#f3f3f3;
+}
+
+.aslan-img{
+    width:240px;
+}
+
+.aslan-text h2{
+    margin:0 0 10px;
+    font-size:34px;
+    color:#222;
+}
+
+.aslan p{
+    color:#555;
+    line-height:1.5;
+}
+
+.aslan-text a{
+    color:#1457db;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* FOOTER */
+
+.footer{
+    background:#dddddd;
+    text-align:center;
+    padding:30px;
+}
+
+.xx{
+    margin-bottom:20px;
+}
+
+.xx img{
+    width:22px;
+    margin:0 10px;
+}
+
+.footer p{
+    font-size:14px;
+    color:#555;
+}
